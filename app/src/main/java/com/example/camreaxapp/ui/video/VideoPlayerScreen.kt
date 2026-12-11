@@ -1,6 +1,7 @@
 package com.example.camreaxapp.ui.video
 
 import android.net.Uri
+import android.view.View
 import androidx.activity.compose.BackHandler
 import androidx.compose.foundation.background
 import androidx.compose.foundation.layout.Box
@@ -66,6 +67,7 @@ fun VideoPlayerScreen(
                 PlayerView(ctx).apply {
                     player = exoPlayer
                     useController = true
+                    findViewById<View>(androidx.media3.ui.R.id.exo_settings)?.visibility = View.GONE
                 }
             },
             modifier = Modifier.fillMaxSize()
